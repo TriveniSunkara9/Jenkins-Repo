@@ -1,0 +1,6 @@
+title = "Custom Gitleaks Config"
+
+[[rules]]
+description = "Generic API Key"
+regex = '''(?i)(api|token|key|secret)[=:]?[ \t]*['"]?[a-z0-9_\-]{20,}['"]?'''
+tags = ["apikey"]

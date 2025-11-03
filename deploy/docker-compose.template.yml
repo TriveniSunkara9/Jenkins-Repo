@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  service-node:
+    image: your-dockerhub-username/service-node:<IMAGE_TAG>
+    ports:
+      - "3000:3000"
+
+  service-python:
+    image: your-dockerhub-username/service-python:<IMAGE_TAG>
+    ports:
+      - "5000:5000"
+
+  service-java:
+    image: your-dockerhub-username/service-java:<IMAGE_TAG>
+    ports:
+      - "8080:8080"
+
